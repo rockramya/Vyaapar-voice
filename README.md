@@ -4,7 +4,7 @@ Vyapaar Voice is a shopkeeping workspace for tracking customer ledgers, cash sal
 
 ## Project layout
 
-```text
+
 frontend/                 React + Vite + TypeScript app
   src/app/                App routing and route-level code splitting
   src/components/         Shared navigation, forms, feedback, and tables
@@ -29,27 +29,27 @@ docker-compose.yml        Local frontend and backend services
 .env.example              Example local environment settings
 .gitignore                Generated files and secrets to omit from Git
 LICENSE                   MIT license
-```
+
 
 ## Run locally
 
 Frontend (Node.js 22 or newer):
 
-```sh
+
 cd frontend
 npm install
 npm run dev
-```
+
 
 Backend (Python 3.12 or newer):
 
-```sh
+
 cd backend
 python -m venv .venv
 # Activate the virtual environment, then:
 pip install -r requirements.txt
 uvicorn app.main:app --reload
-```
+
 
 The frontend starts at `http://localhost:5173`; the API starts at `http://localhost:8000`. The frontend has responsive pages for the dashboard, voice assistant, customers, customer ledger, transactions, reports, and settings. The dashboard, history, reports, and ledger read live API data; sales charts and today's sales are derived from persisted transaction history. The voice page uses browser speech recognition where available and asks the user to review a parsed transaction before saving. The API root (`/`) returns a basic service status.
 
